@@ -1,0 +1,60 @@
+<header class="header">
+  <div class="header-content">
+    <div class="logo">
+      <span class="logo-icon">🔒</span>
+      <span class="logo-text">NXCTF Docs</span>
+    </div>
+    <nav class="nav">
+      <a href="/">Home</a>
+      <a href="/docs">Documentation</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .header {
+    background-color: var(--color-primary-bg);
+    border-bottom: 1px solid var(--color-border);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  .header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .logo-icon {
+    color: var(--color-accent);
+  }
+  
+  .logo-text {
+    background: linear-gradient(135deg, var(--color-text), var(--color-accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .nav {
+    display: flex;
+    gap: 2rem;
+  }
+  
+  .nav a {
+    font-weight: 500;
+  }
+</style>
